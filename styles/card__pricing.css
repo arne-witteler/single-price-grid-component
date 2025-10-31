@@ -1,0 +1,60 @@
+@import url(variables.css);
+
+.card__pricing {
+  background-color: var(--color-teal-500);
+  color: var(--color-white);
+  padding: 20px 40px;
+}
+
+.card__subtitle {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: 0.25px;
+  margin-bottom: 16px;
+}
+
+.card__amount {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  align-items: center;
+}
+
+.card__price {
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.4px;
+}
+
+.card__duration {
+  font-size: 16px;
+  font-weight: 200;
+  letter-spacing: -0.5px;
+  color: var(--color-white);
+  opacity: 0.5;
+}
+
+.card__text {
+  font-size: 16px;
+  line-height: 1.65;
+  letter-spacing: -0.5px;
+  font-weight: 300;
+  margin-bottom: 30px;
+}
+
+.card__button {
+  width: 100%;
+  padding: 15px 0;
+  background-color: var(--color-green-400);
+  color: var(--color-white);
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  line-height: 1.45;
+  letter-spacing: -0.25px;
+  margin-bottom: 8px;
+}

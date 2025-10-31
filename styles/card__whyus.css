@@ -1,0 +1,25 @@
+@import url(variables.css);
+
+.card__whyus {
+  background-color: var(--color-teal-400);
+  color: var(--color-white);
+  padding: 20px 40px;
+}
+
+.card__title {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.25px;
+  margin-bottom: 16px;
+}
+
+.card__list {
+  list-style: none;
+  opacity: 0.5;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.card__item {
+}
