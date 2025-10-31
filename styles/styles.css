@@ -38,3 +38,20 @@ html, body {
 .attribution a {
   color: hsl(228, 45%, 44%);
 }
+
+@media (min-width: 768px) {
+  .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    max-width: 635px;
+  }
+
+  .card {
+    display: grid;
+    grid-template-columns: 2fr 2fr;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+}

@@ -27,3 +27,10 @@
   letter-spacing: -0.5px;
   font-weight: 300;
 }
+
+@media (min-width: 768px) {
+  .card__intro {
+    grid-column-start: 1;
+    grid-column-end: 3;
+  }
+}
