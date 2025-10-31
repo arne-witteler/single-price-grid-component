@@ -1,0 +1,10 @@
+:root {
+  --color-white: hsl(0, 0%, 100%);
+  --color-gray-500: hsl(218, 22%, 67%);
+  --color-teal-500: hsl(179, 62%,43%);
+  --color-teal-400: hsl(179, 48%, 52%);
+  --color-teal-100: hsl(204, 43%, 93%);
+  --color-green-400: hsl(71, 73%, 54%);
+
+  --font-family: 'Karla', sans-serif;
+}
